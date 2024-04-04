@@ -18,3 +18,9 @@ Room: Auditorium D ?
 | Tuesday | Lecture | 10:00 - 12:00 |
 | Thursday | Lecture | 13:00 - 15:00 |
 | | Exercise session | 15:00 - 17:00 |
+
+## Week by Week
+
+| Week | Day | Time | Lecturer | Topic | Notes |
+|---|---|---|---|---|---|
+| 1 | Tuesday | 10:00 - 12:00 | Van de Meent | TBA |  |
