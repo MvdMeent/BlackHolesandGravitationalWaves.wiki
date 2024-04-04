@@ -64,5 +64,5 @@ Lecture notes for the course will be made available here in due time.
 In addition we will be referring to several sources from additional reading:
 * "General Relativity and Cosmology", Lecture notes by Troels Harmark
 * Robert Wald, "General Relativity"
-* Sean M. Carrol,  "Spacetime and Geometry" , based on .[these lecture notes](https://arxiv.org/abs/gr-qc/9712019)
+* Sean M. Carrol,  "Spacetime and Geometry" , based on [these lecture notes](https://arxiv.org/abs/gr-qc/9712019).
 * Michele Maggiore, "Gravitational Waves"
