@@ -21,6 +21,11 @@ Room: Auditorium D ?
 
 ## Week by Week
 
-| Week | Day | Time | Lecturer | Topic | Notes |
-|:---:|---|---|---|:---|:---|
-|  1 | Tuesday | 10:00 - 12:00 | Van de Meent | TBA |  |
+| Week | Date | Time | Lecturer | Topic | Notes |
+|:---:|:---|:---:|:---|:---|:---|
+| 1 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | TBA |  |
+|   | Thursday 25 April | 13:00 - 15:00 | Van de Meent | TBA |  |
+|   | Thursday 25 April | 15:00 - 17:00 | Van de Meent | TBA |  |
+| 2 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | TBA |  |
+|   | Thursday 2 May | 13:00 - 15:00 | Van de Meent | TBA |  |
+|   | Thursday 2 May | 15:00 - 17:00 | Van de Meent | TBA |  |
