@@ -22,5 +22,5 @@ Room: Auditorium D ?
 ## Week by Week
 
 | Week | Day | Time | Lecturer | Topic | Notes |
-|---|---|---|---|---|---|
+|:---:|---|---|---|:---|:---|
 |  1 | Tuesday | 10:00 - 12:00 | Van de Meent | TBA |  |
