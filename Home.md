@@ -13,6 +13,7 @@ Along the course students will follow in person lectures, read additional materi
 
 Room: Auditorium D ?
 
+|---|---|---|
 | Tuesday | Lecture | 10:00 - 12:00 |
 | Thursday | Lecture | 13:00 - 15:00 |
 | Exercise | session | 15:00 - 17:00 |
