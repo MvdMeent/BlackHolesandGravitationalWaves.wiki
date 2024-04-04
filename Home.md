@@ -54,5 +54,15 @@ Room: Auditorium D ?
 # Lecturers
 * Maarten van de Meent, Office 02-2-Cc12, E-mail: maarten.meent@nbi.ku.dk
 * Jose Maria Ezquiaga, Office 02-2-Cc11, E-mail: jose.ezquiaga@nbi.ku.dk
+
 # Evaluation
 The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. End a take home exam in week 9.
+
+# Literature
+Lecture notes for the course will be made available here in due time.
+
+In addition we will be referring to several sources from additional reading:
+* "General Relativity and Cosmology", Lecture notes by Troels Harmark
+* Robert Wald, "General Relativity"
+* Sean M. Carrol,  "Spacetime and Geometry" , based on .[these lecture notes](https://arxiv.org/abs/gr-qc/9712019)
+* Michele Maggiore, "Gravitational Waves"
