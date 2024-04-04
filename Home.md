@@ -34,7 +34,7 @@ Room: Auditorium D ?
 | 4 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | TBA |  |
 |   | Thursday 16 May | 13:00 - 15:00 | Van de Meent | TBA |  |
 |   | Thursday 16 May | 15:00 - 17:00 | Van de Meent | TBA |  |
-|   | Friday 17 May | Noon |  | Van de Meent | ** Hand-in Sheet 1 due ** |
+|   | Friday 17 May | Noon | Van de Meent | | **Hand-in Sheet 1 due** |
 | 5 | Tuesday 21 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
 |   | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
 |   | Thursday 23 May | 15:00 - 17:00 | Ezquiaga | TBA |  |
@@ -47,6 +47,6 @@ Room: Auditorium D ?
 | 8 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
 |   | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
 |   | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
-|   | Friday 14 June | Noon |  | Ezquiaga | ** Hand-in Sheet 2 due ** ??|
-|   | ?? | ?? |  |  | ** Take home exam available ** ??|
-|   | ?? | ?? |  |  | ** Take home exam due ** ??|
+|   | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** ??|
+|   | ?? | ?? |  |  | **Take home exam available** ??|
+|   | ?? | ?? |  |  | **Take home exam due** ??|
