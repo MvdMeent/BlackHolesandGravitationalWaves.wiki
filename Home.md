@@ -50,3 +50,9 @@ Room: Auditorium D ?
 |   | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** ??|
 |   | ?? | ?? |  |  | **Take home exam available** ??|
 |   | ?? | ?? |  |  | **Take home exam due** ??|
+
+# Lecturers
+* Maarten van de Meent, Office 02-2-Cc12, E-mail: maarten.meent@nbi.ku.dk
+* Jose Maria Ezquiaga, Office 02-2-Cc11, E-mail: jose.ezquiaga@nbi.ku.dk
+# Evaluation
+The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. End a take home exam in week 9.
