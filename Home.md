@@ -60,7 +60,7 @@ The course will be evaluated based on two hand in exercise sheets due at the end
 Lecture notes for the course will be made available here in due time.
 
 In addition we will be referring to several sources from additional reading:
-* "General Relativity and Cosmology", [Lecture Notes](GR Lecture Notes 2023.pdf) by Troels Harmark
+* "General Relativity and Cosmology", [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/GR%20Lecture%20Notes%202023.pdf) by Troels Harmark
 * Robert Wald, "General Relativity"
 * Sean M. Carroll,  "Spacetime and Geometry" , based on [these lecture notes](https://arxiv.org/abs/gr-qc/9712019).
 * Michele Maggiore, "Gravitational Waves"
