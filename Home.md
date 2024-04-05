@@ -23,33 +23,33 @@ Room: Auditorium C
 
 | Week | Date | Time | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|
-| 1 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | TBA |  |
-|   | Thursday 25 April | 13:00 - 15:00 | Van de Meent | TBA |  |
-|   | Thursday 25 April | 15:00 - 17:00 | Van de Meent | TBA |  |
-| 2 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | TBA |  |
-|   | Thursday 2 May | 13:00 - 15:00 | Van de Meent | TBA |  |
-|   | Thursday 2 May | 15:00 - 17:00 | Van de Meent | TBA |  |
-| 3 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | TBA |  |
-|   | Thursday 9 May |  |  |  | **Public Holiday** |
-| 4 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | TBA |  |
-|   | Thursday 16 May | 13:00 - 15:00 | Van de Meent | TBA |  |
-|   | Thursday 16 May | 15:00 - 17:00 | Van de Meent | TBA |  |
-|   | Friday 17 May | Noon | Van de Meent | | **Hand-in Sheet 1 due** |
-| 5 | Tuesday 21 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
-|   | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
-|   | Thursday 23 May | 15:00 - 17:00 | Ezquiaga | TBA |  |
-| 6 | Tuesday 28 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
-|   | Thursday 30 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
-|   | Thursday 30 May | 15:00 - 17:00 | Ezquiaga | TBA |  |
-| 7 | Tuesday 4 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
-|   | Thursday 6 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
-|   | Thursday 6 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
-| 8 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
-|   | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
-|   | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
-|   | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
-| 9 | Monday 17 June | Noon |  |  | **Take home exam available** |
-|   | Thursday 20 June | Noon |  |  | **Take home exam due** |
+| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | TBA |  |
+|    | Thursday 25 April | 13:00 - 15:00 | Van de Meent | TBA |  |
+|    | Thursday 25 April | 15:00 - 17:00 | Van de Meent | TBA |  |
+| 18 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | TBA |  |
+|    | Thursday 2 May | 13:00 - 15:00 | Van de Meent | TBA |  |
+|    | Thursday 2 May | 15:00 - 17:00 | Van de Meent | TBA |  |
+| 19 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | TBA |  |
+|    | Thursday 9 May |  |  |  | **Public Holiday** |
+| 20 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | TBA |  |
+|    | Thursday 16 May | 13:00 - 15:00 | Van de Meent | TBA |  |
+|    | Thursday 16 May | 15:00 - 17:00 | Van de Meent | TBA |  |
+|    | Friday 17 May | Noon | Van de Meent | | **Hand-in Sheet 1 due** |
+| 21 | Tuesday 21 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
+|    | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
+|    | Thursday 23 May | 15:00 - 17:00 | Ezquiaga | TBA |  |
+| 22 | Tuesday 28 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
+|    | Thursday 30 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
+|    | Thursday 30 May | 15:00 - 17:00 | Ezquiaga | TBA |  |
+| 23 | Tuesday 4 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
+|    | Thursday 6 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
+|    | Thursday 6 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
+| 24 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
+|    | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
+|    | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
+|    | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
+| 25 | Monday 17 June | Noon |  |  | **Take home exam available** |
+|    | Thursday 20 June | Noon |  |  | **Take home exam due** |
 
 # Lecturers
 * Maarten van de Meent, Office 02-2-Cc12, E-mail: maarten.meent@nbi.ku.dk
