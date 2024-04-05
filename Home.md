@@ -47,9 +47,9 @@ Room: Auditorium C
 | 8 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
 |   | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
 |   | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
-|   | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** ??|
-|   | ?? | ?? |  |  | **Take home exam available** ??|
-|   | ?? | ?? |  |  | **Take home exam due** ??|
+|   | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
+| 9 | Monday 17 June | Noon |  |  | **Take home exam available** |
+|   | Thursday 20 June | Noon |  |  | **Take home exam due** |
 
 # Lecturers
 * Maarten van de Meent, Office 02-2-Cc12, E-mail: maarten.meent@nbi.ku.dk
