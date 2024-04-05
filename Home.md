@@ -7,8 +7,6 @@ In this course we will explore the fundamentals of black hole theory and their o
 
 This course is designed for master and graduate students. Previous knowledge of General Relativity, for example attending the General Relativity and Cosmology course in Block 2, is a prerequisite.  
 
-Along the course students will follow in person lectures, read additional materials, work on exercise assignments and develop a final project. 
-
 # Class schedule
 
 Room: Auditorium C
