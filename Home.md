@@ -56,7 +56,7 @@ Room: Auditorium C
 * Jose Maria Ezquiaga, Office 02-2-Cc11, E-mail: jose.ezquiaga@nbi.ku.dk
 
 # Evaluation
-The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. End a take home exam in week 9.
+The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. End a take home exam in week 25.
 
 # Literature
 Lecture notes for the course will be made available here in due time.
