@@ -11,7 +11,7 @@ Along the course students will follow in person lectures, read additional materi
 
 # Class schedule
 
-Room: Auditorium D ?
+Room: Auditorium C
 
 | Day | Type | Time |
 |---|---|---|
