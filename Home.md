@@ -61,6 +61,7 @@ The lecture notes for the first week are available [here](https://github.com/Mvd
 
 In addition we will be referring to several sources from additional reading:
 * "General Relativity and Cosmology", [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/GR%20Lecture%20Notes%202023.pdf) by Troels Harmark
+* Harvey Reall's, [Lecture Notes on Black Holes](http://www.damtp.cam.ac.uk/user/hsr1000/black_holes_lectures_2020.pdf)
 * Robert Wald, "General Relativity"
 * Sean M. Carroll,  "Spacetime and Geometry" , based on [these lecture notes](https://arxiv.org/abs/gr-qc/9712019).
 * Michele Maggiore, "Gravitational Waves"
