@@ -21,7 +21,7 @@ Room: Auditorium C
 
 | Week | Date | Time | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|
-| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams | [Le](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week1.pdf) |
+| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week1.pdf) |
 |    | Thursday 25 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes-KillingLie.pdf) |
 |    | Thursday 25 April | 15:00 - 17:00 | Van de Meent | [Exercise Sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/ExerciseSheet-week1.pdf) |  |
 | 18 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | TBA |  |
