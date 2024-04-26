@@ -21,8 +21,8 @@ Room: Auditorium C
 
 | Week | Date | Time | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|
-| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams |  |
-|    | Thursday 25 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole |  |
+| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams | [Le](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week1.pdf) |
+|    | Thursday 25 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes-KillingLie.pdf) |
 |    | Thursday 25 April | 15:00 - 17:00 | Van de Meent | [Exercise Sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/ExerciseSheet-week1.pdf) |  |
 | 18 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | TBA |  |
 |    | Thursday 2 May | 13:00 - 15:00 | Van de Meent | TBA |  |
@@ -57,7 +57,7 @@ Room: Auditorium C
 The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. And a take home exam in week 25.
 
 # Literature
-The lecture notes for the first week are available [here](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week1.pdf). (These notes are a work in progress and will be updated as the course progresses.)
+The lecture notes are available [here](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf). (These notes are a work in progress and will be updated as the course progresses.)
 
 In addition we will be referring to several sources from additional reading:
 * "General Relativity and Cosmology", [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/GR%20Lecture%20Notes%202023.pdf) by Troels Harmark
