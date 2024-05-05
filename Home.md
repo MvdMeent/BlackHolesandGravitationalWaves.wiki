@@ -27,7 +27,7 @@ Room: Auditorium C
 | 18 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | Kerr Geodesics | [Week 2 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week2.pdf) |
 |    | Thursday 2 May | 13:00 - 15:00 | Van de Meent | Kerr Geodesics (Continued) | (Expanded lecture notes coming soon.) |
 |    | Thursday 2 May | 15:00 - 17:00 | Van de Meent | [Exercise sheet 2](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/ExerciseSheet-week2.pdf) |  |
-| 19 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | TBA |  |
+| 19 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations | [Week 3 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week3.pdf) |
 |    | Thursday 9 May |  |  |  | **Public Holiday** |
 | 20 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | TBA |  |
 |    | Thursday 16 May | 13:00 - 15:00 | Van de Meent | TBA |  |
