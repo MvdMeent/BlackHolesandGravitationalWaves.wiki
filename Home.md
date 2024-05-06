@@ -54,7 +54,7 @@ Room: Auditorium C
 * Jose Maria Ezquiaga, Office 02-2-Cc11, E-mail: jose.ezquiaga@nbi.ku.dk
 
 # Evaluation
-The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. And a take home exam in week 25.
+The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. And a take home exam in week 25. The relative weight of each in the final grade will be 20% for each of the hand-in sheets and 60% for the take home exam.
 
 # Literature
 The lecture notes are available [here](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf). (These notes are a work in progress and will be updated as the course progresses.)
