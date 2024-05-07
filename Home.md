@@ -30,9 +30,9 @@ Room: Auditorium C
 | 19 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations | [Week 3 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes_week3.pdf) |
 |    | Thursday 9 May |  |  |  | **Public Holiday** |
 | 20 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | The Teukolsky equation |  |
-|    | Thursday 16 May | 13:00 - 15:00 | Van de Meent | TBA |  |
-|    | Thursday 16 May | 15:00 - 17:00 | Van de Meent | TBA |  |
-|    | Friday 17 May | Noon | Van de Meent | | **Hand-in Sheet 1 due** |
+|    | Thursday 16 May | 13:00 - 15:00 | Van de Meent | Quasinormal modes |  |
+|    | Thursday 16 May | 15:00 - 17:00 | Van de Meent | Questions / round-up part 1 |  |
+|    | Friday 17 May | Noon | Van de Meent |[Hand-in sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/HandinSheet-1.pdf) | **Hand-in Sheet 1 due** |
 | 21 | Tuesday 21 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
 |    | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
 |    | Thursday 23 May | 15:00 - 17:00 | Ezquiaga | TBA |  |
