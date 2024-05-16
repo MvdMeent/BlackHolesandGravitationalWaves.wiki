@@ -65,3 +65,4 @@ In addition we will be referring to several sources from additional reading:
 * Robert Wald, "General Relativity"
 * Sean M. Carroll,  "Spacetime and Geometry" , based on [these lecture notes](https://arxiv.org/abs/gr-qc/9712019).
 * Michele Maggiore, "Gravitational Waves"
+* James Hartle, "Gravity"
