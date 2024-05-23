@@ -34,7 +34,7 @@ Room: Auditorium C
 |    | Thursday 16 May | 15:00 - 17:00 | Van de Meent | Questions / round-up part 1 |  |
 |    | Friday 17 May | Noon | Van de Meent |[Hand-in sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/HandinSheet-1.pdf) | **Hand-in Sheet 1 due** |
 | 21 | Tuesday 21 May | 10:00 - 12:00 | Ezquiaga | Gravitational collapse. Deriving TOV eqs. | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_II_ezquiaga/Lecture_Notes.pdf) |
-|    | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | Chandrasekhar limit. Gravitational lensing by a BH |  |
+|    | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | Chandrasekhar limit, white dwarfs and neutron stars. Evidence of BHs. Gravitational lensing by a BH |  |
 |    | Thursday 23 May | 15:00 - 17:00 | Ezquiaga | Oppenheimer–Snyder model + |  |
 | 22 | Tuesday 28 May | 10:00 - 12:00 | Ezquiaga | TBA |  |
 |    | Thursday 30 May | 13:00 - 15:00 | Ezquiaga | TBA |  |
