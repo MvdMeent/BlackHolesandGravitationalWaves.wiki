@@ -39,9 +39,9 @@ Room: Auditorium C
 | 22 | Tuesday 28 May | 10:00 - 12:00 | Ezquiaga | GW general properties + Derivation quadrupole formula | Sec. 2.1 |
 |    | Thursday 30 May | 13:00 - 15:00 | Ezquiaga | GWs from circular binary | Sec. 2.2 |
 |    | Thursday 30 May | 15:00 - 17:00 | Ezquiaga | Radiative degrees of freedom + |  |
-| 23 | Tuesday 4 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
-|    | Thursday 6 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
-|    | Thursday 6 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
+| 23 | Tuesday 4 June | 10:00 - 12:00 | Ezquiaga | GW prop curved backgrounds + cosmo prop | Sec. 3.1-2 |
+|    | Thursday 6 June | 13:00 - 15:00 | Ezquiaga | Gravitational lensing | Sec. 3.3 |
+|    | Thursday 6 June | 15:00 - 17:00 | Ezquiaga | Curved prop + discussion Hand-in Sheet 1 |  |
 | 24 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
 |    | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
 |    | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
