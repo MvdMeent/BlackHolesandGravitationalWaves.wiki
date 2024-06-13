@@ -42,7 +42,7 @@ Room: Auditorium C
 | 23 | Tuesday 4 June | 10:00 - 12:00 | Ezquiaga | GW prop curved backgrounds + cosmo prop | Sec. 3.1-2 |
 |    | Thursday 6 June | 13:00 - 15:00 | Ezquiaga | Gravitational lensing | Sec. 3.3 |
 |    | Thursday 6 June | 15:00 - 17:00 | Ezquiaga | Curved prop + discussion Hand-in Sheet 1 |  |
-| 24 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | TBA |  |
+| 24 | Tuesday 11 June | 10:00 - 12:00 | Ezquiaga | GW detectors + matched filtering | Sec. 4.1 + 4.2.1 |
 |    | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | TBA |  |
 |    | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | TBA |  |
 |    | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
