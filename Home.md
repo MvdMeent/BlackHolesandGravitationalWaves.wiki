@@ -46,7 +46,7 @@ Room: Auditorium C
 |    | Thursday 13 June | 13:00 - 15:00 | Ezquiaga | Parameter estimation + population analyses | 4.2.2 + 4.2.3 |
 |    | Thursday 13 June | 15:00 - 17:00 | Ezquiaga | Q.A. |  |
 |    | Friday 14 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
-| 25 | Monday 17 June | Noon |  |  | **Take home exam available** |
+| 25 | Monday 17 June | Noon |  | [Exam](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Exam/Exam_2024.pdf) | **Take home exam available** |
 |    | Thursday 20 June | Noon |  |  | **Take home exam due** |
 
 # Lecturers
