@@ -21,18 +21,18 @@ Room: Auditorium C
 
 | Week | Date | Time | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|
-| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf) |
-|    | Thursday 25 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf) |
-|    | Thursday 25 April | 15:00 - 17:00 | Van de Meent | [Exercise Sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/ExerciseSheet-week1.pdf) |  |
-| 18 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | Kerr Geodesics | [Week 2 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf) |
+| 17 | Tuesday 23 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
+|    | Thursday 25 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
+|    | Thursday 25 April | 15:00 - 17:00 | Van de Meent | [Exercise Sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/ExerciseSheet-week1.pdf) |  |
+| 18 | Tuesday 30 April | 10:00 - 12:00 | Van de Meent | Kerr Geodesics | [Week 2 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
 |    | Thursday 2 May | 13:00 - 15:00 | Van de Meent | Kerr Geodesics (Continued) | (Expanded lecture notes coming soon.) |
-|    | Thursday 2 May | 15:00 - 17:00 | Van de Meent | [Exercise sheet 2](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/ExerciseSheet-week2.pdf) |  |
-| 19 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations | [Week 3 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf) |
+|    | Thursday 2 May | 15:00 - 17:00 | Van de Meent | [Exercise sheet 2](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/ExerciseSheet-week2.pdf) |  |
+| 19 | Tuesday 7 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations | [Week 3 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
 |    | Thursday 9 May |  |  |  | **Public Holiday** |
-| 20 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | The Teukolsky equation | [Week 4 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf) |
+| 20 | Tuesday 14 May | 10:00 - 12:00 | Van de Meent | The Teukolsky equation | [Week 4 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
 |    | Thursday 16 May | 13:00 - 15:00 | Van de Meent | Quasinormal modes |  |
 |    | Thursday 16 May | 15:00 - 17:00 | Van de Meent | Questions / round-up part 1 |  |
-|    | Friday 17 May | Noon | Van de Meent |[Hand-in sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/HandinSheet-1.pdf) | **Hand-in Sheet 1 due** |
+|    | Friday 17 May | Noon | Van de Meent |[Hand-in sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/HandinSheet-1.pdf) | **Hand-in Sheet 1 due** |
 | 21 | Tuesday 21 May | 10:00 - 12:00 | Ezquiaga | Gravitational collapse. Deriving TOV eqs. | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_II_ezquiaga/Lecture_Notes.pdf) Sec. 1.1 |
 |    | Thursday 23 May | 13:00 - 15:00 | Ezquiaga | Chandrasekhar limit, white dwarfs and neutron stars. Evidence of BHs. Gravitational lensing by a BH | Sec. 1.2, 1.3 |
 |    | Thursday 23 May | 15:00 - 17:00 | Ezquiaga | Oppenheimer–Snyder model + |  |
