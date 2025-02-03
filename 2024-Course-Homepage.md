@@ -23,30 +23,29 @@ Room: TBD
 
 | Week | Date | Time | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|
-| 17 | Tuesday 22 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
-|    | Thursday 24 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
-|    | Thursday 24 April | 15:00 - 17:00 | Van de Meent | [Exercise Sheet 1](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/ExerciseSheet-week1.pdf) |  |
-| 18 | Tuesday 29 April | 10:00 - 12:00 | Van de Meent | Kerr Geodesics | [Week 2 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
-|    | Thursday 1 May | 13:00 - 15:00 | Van de Meent | Kerr Geodesics (Continued) | (Expanded lecture notes coming soon.) |
-|    | Thursday 1 May | 15:00 - 17:00 | Van de Meent | [Exercise sheet 2](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/ExerciseSheet-week2.pdf) |  |
-| 19 | Tuesday 6 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations | [Week 3 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
-|    | Thursday 8 May | 13:00 - 15:00 | Van de Meent | Kerr Geodesics (Continued) | (Expanded lecture notes coming soon.) |
-|    | Thursday 8 May | 15:00 - 17:00 | Van de Meent | [Exercise sheet 2](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/| 20 | Tuesday 12 May | 10:00 - 12:00 | Van de Meent | The Teukolsky equation | [Week 4 notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_I_van_de_meent/BHandGWnotes.pdf) |
-|    | Thursday 15 May | 13:00 - 15:00 | Van de Meent | Quasinormal modes |  |
-|    | Thursday 15 May | 15:00 - 17:00 | Van de Meent | Questions / round-up part 1 |  |
+| 17 | Tuesday 22 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams |  |
+|    | Thursday 24 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole |  |
+|    | Thursday 24 April | 15:00 - 17:00 | Van de Meent | Exercise Sheet 1 |  |
+| 18 | Tuesday 29 April | 10:00 - 12:00 | Van de Meent | Kerr Geodesics |  |
+|    | Thursday 1 May | 13:00 - 15:00 | Van de Meent | Kerr Geodesics (Continued) |  |
+|    | Thursday 1 May | 15:00 - 17:00 | Van de Meent | Exercise sheet 2 |  |
+| 19 | Tuesday 6 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations |  |
+|    | Thursday 8 May | 13:00 - 15:00 | Van de Meent | The Teukolsky equation |  |
+|    | Thursday 8 May | 15:00 - 17:00 | Van de Meent |  |  |
+| 20 | Tuesday 12 May | 10:00 - 12:00 | Van de Meent | Quasinormal modes |  |
+|    | Thursday 15 May | 13:00 - 15:00 | Van de Meent |  |  |
+|    | Thursday 15 May | 15:00 - 17:00 | Van de Meent |  |  |
 |    | Friday 16 May | Noon | Van de Meent |  | **Hand-in Sheet 1 due** |
-| 21 | Tuesday 20 May | 10:00 - 12:00 | Ezquiaga | Gravitational collapse. Deriving TOV eqs. | [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/part_II_ezquiaga/Lecture_Notes.pdf) Sec. 1.1 |
-|    | Thursday 22 May | 13:00 - 15:00 | Ezquiaga | Chandrasekhar limit, white dwarfs and neutron stars. Evidence of BHs. Gravitational lensing by a BH | Sec. 1.2, 1.3 |
-|    | Thursday 22 May | 15:00 - 17:00 | Ezquiaga | Oppenheimer–Snyder model + |  |
-| 22 | Tuesday 27 May | 10:00 - 12:00 | Ezquiaga | GW general properties + Derivation quadrupole formula | Sec. 2.1 |
-|    | Thursday 29 May | 13:00 - 15:00 | Ezquiaga | GWs from circular binary | Sec. 2.2 |
-|    | Thursday 29 May | 15:00 - 17:00 | Ezquiaga | Radiative degrees of freedom + |  |
-| 23 | Tuesday 3 June | 10:00 - 12:00 | Ezquiaga | GW prop curved backgrounds + cosmo prop | Sec. 3.1-2 |
-|    | Thursday 5 June | 13:00 - 15:00 | Ezquiaga | Gravitational lensing | Sec. 3.3 |
-|    | Thursday 5 June | 15:00 - 17:00 | Ezquiaga | Curved prop + discussion Hand-in Sheet 1 |  |
-| 24 | Tuesday 10 June | 10:00 - 12:00 | Ezquiaga | GW detectors + matched filtering | Sec. 4.1 + 4.2.1 |
-|    | Thursday 12 June | 13:00 - 15:00 | Ezquiaga | Parameter estimation + population analyses | 4.2.2 + 4.2.3 |
-|    | Thursday 12 June | 15:00 - 17:00 | Ezquiaga | Q.A. |  |
+| 21 | Tuesday 20 May | 10:00 - 12:00 | Ezquiaga |  |  |
+|    | Thursday 22 May | 13:00 - 15:00 | Ezquiaga |  |  |
+|    | Thursday 22 May | 15:00 - 17:00 | Ezquiaga |  |  |
+| 22 | Tuesday 27 May | 10:00 - 12:00 | Ezquiaga |  |  |
+|    | Thursday 29 May | |  |**Public Holiday** |  |
+| 23 | Tuesday 3 June | 10:00 - 12:00 | Ezquiaga |  |  |
+|    | Thursday 5 June |  |  | **Public Holiday** |  |
+| 24 | Tuesday 10 June | 10:00 - 12:00 | Ezquiaga |  |  |
+|    | Thursday 12 June | 13:00 - 15:00 | Ezquiaga |  |  |
+|    | Thursday 12 June | 15:00 - 17:00 | Ezquiaga |  |  |
 |    | Friday 13 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
 | 25 | Monday 16 June | Noon |  |   | **Take home exam available** |
 |    | Thursday 19 June | Noon |  |  | **Take home exam due** |
