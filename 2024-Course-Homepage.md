@@ -1,4 +1,6 @@
 Welcome to the Black Holes and Gravitational Waves course page.
+**UNDER CONSTRUCTION**
+
 
 # Course Description
 Black holes are among the most unique objects in the Universe from a theoretical and observational perspective. Their study promises to deepen our understanding about gravity, its connection with other fundamental forces and its role in the formation and evolution of the cosmos. Black holes are nowadays also a central piece of the astronomical program from the imaging of the Event Horizon Telescope to the gravitational waves detected by LIGO, Virgo and KAGRA.
