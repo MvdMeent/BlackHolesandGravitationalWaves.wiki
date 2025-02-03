@@ -23,29 +23,29 @@ Room: TBD
 
 | Week | Date | Time | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|
-| 17 | Tuesday 22 April | 10:00 - 12:00 | Van de Meent | Causal structure and Penrose diagrams |  |
-|    | Thursday 24 April | 13:00 - 15:00 | Van de Meent | Penrose diagram of a Kerr black hole |  |
-|    | Thursday 24 April | 15:00 - 17:00 | Van de Meent | Exercise Sheet 1 |  |
-| 18 | Tuesday 29 April | 10:00 - 12:00 | Van de Meent | Kerr Geodesics |  |
-|    | Thursday 1 May | 13:00 - 15:00 | Van de Meent | Kerr Geodesics (Continued) |  |
-|    | Thursday 1 May | 15:00 - 17:00 | Van de Meent | Exercise sheet 2 |  |
-| 19 | Tuesday 6 May | 10:00 - 12:00 | Van de Meent | Black hole perturbations |  |
-|    | Thursday 8 May | 13:00 - 15:00 | Van de Meent | The Teukolsky equation |  |
-|    | Thursday 8 May | 15:00 - 17:00 | Van de Meent |  |  |
-| 20 | Tuesday 12 May | 10:00 - 12:00 | Van de Meent | Quasinormal modes |  |
-|    | Thursday 15 May | 13:00 - 15:00 | Van de Meent |  |  |
-|    | Thursday 15 May | 15:00 - 17:00 | Van de Meent |  |  |
+| 17 | Tuesday 22 April | 10:00 - 12:00 | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
+|    | Thursday 24 April | 13:00 - 15:00 | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
+|    | Thursday 24 April | 15:00 - 17:00 | Van de Meent | Exercise session 1: |  |
+| 18 | Tuesday 29 April | 10:00 - 12:00 | Van de Meent | Lecture 3: Kerr Geodesics |  |
+|    | Thursday 1 May | 13:00 - 15:00 | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
+|    | Thursday 1 May | 15:00 - 17:00 | Van de Meent | Exercise session 2: |  |
+| 19 | Tuesday 6 May | 10:00 - 12:00 | Van de Meent | Lecture 5: Black hole perturbations |  |
+|    | Thursday 8 May | 13:00 - 15:00 | Van de Meent | Lecture 6: The Teukolsky equation |  |
+|    | Thursday 8 May | 15:00 - 17:00 | Van de Meent | Exercise session 3: |  |
+| 20 | Tuesday 12 May | 10:00 - 12:00 | Van de Meent | Lecture 7: Quasinormal modes |  |
+|    | Thursday 15 May | 13:00 - 15:00 | Ezquiaga | Lecture 8: |  |
+|    | Thursday 15 May | 15:00 - 17:00 | Ezquiaga | Exercise session 4: |  |
 |    | Friday 16 May | Noon | Van de Meent |  | **Hand-in Sheet 1 due** |
-| 21 | Tuesday 20 May | 10:00 - 12:00 | Ezquiaga |  |  |
-|    | Thursday 22 May | 13:00 - 15:00 | Ezquiaga |  |  |
-|    | Thursday 22 May | 15:00 - 17:00 | Ezquiaga |  |  |
-| 22 | Tuesday 27 May | 10:00 - 12:00 | Ezquiaga |  |  |
+| 21 | Tuesday 20 May | 10:00 - 12:00 | Ezquiaga | Lecture 9: |  |
+|    | Thursday 22 May | 13:00 - 15:00 | Ezquiaga | Lecture 10: |  |
+|    | Thursday 22 May | 15:00 - 17:00 | Ezquiaga | Exercise session 5: |  |
+| 22 | Tuesday 27 May | 10:00 - 12:00 | Ezquiaga |  Lecture 11:|  |
 |    | Thursday 29 May | |  |**Public Holiday** |  |
-| 23 | Tuesday 3 June | 10:00 - 12:00 | Ezquiaga |  |  |
+| 23 | Tuesday 3 June | 10:00 - 12:00 | Ezquiaga | Lecture 12: |  |
 |    | Thursday 5 June |  |  | **Public Holiday** |  |
-| 24 | Tuesday 10 June | 10:00 - 12:00 | Ezquiaga |  |  |
-|    | Thursday 12 June | 13:00 - 15:00 | Ezquiaga |  |  |
-|    | Thursday 12 June | 15:00 - 17:00 | Ezquiaga |  |  |
+| 24 | Tuesday 10 June | 10:00 - 12:00 | Ezquiaga | Lecture 13: |  |
+|    | Thursday 12 June | 13:00 - 15:00 | Ezquiaga | Lecture 14: |  |
+|    | Thursday 12 June | 15:00 - 17:00 | Ezquiaga | Exercise session 6: |  |
 |    | Friday 13 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
 | 25 | Monday 16 June | Noon |  |   | **Take home exam available** |
 |    | Thursday 19 June | Noon |  |  | **Take home exam due** |
