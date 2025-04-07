@@ -21,31 +21,31 @@ Room: TBD
 
 ## Week by Week
 
-| Week | Date | Time | Lecturer | Topic | Notes |
-|:---:|:---|:---:|:---|:---|:---|
-| 17 | Tuesday 22 April | 10:00 - 12:00 | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
-|    | Thursday 24 April | 13:00 - 15:00 | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
-|    | Thursday 24 April | 15:00 - 17:00 | Van de Meent | Exercise session 1: |  |
-| 18 | Tuesday 29 April | 10:00 - 12:00 | Van de Meent | Lecture 3: Kerr Geodesics |  |
-|    | Thursday 1 May | 13:00 - 15:00 | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
-|    | Thursday 1 May | 15:00 - 17:00 | Van de Meent | Exercise session 2: |  |
-| 19 | Tuesday 6 May | 10:00 - 12:00 | Van de Meent | Lecture 5: Black hole perturbations |  |
-|    | Thursday 8 May | 13:00 - 15:00 | Van de Meent | Lecture 6: The Teukolsky equation |  |
-|    | Thursday 8 May | 15:00 - 17:00 | Van de Meent | Exercise session 3: |  |
-| 20 | Tuesday 12 May | 10:00 - 12:00 | Van de Meent | Lecture 7: Quasinormal modes |  |
-|    | Thursday 15 May | 13:00 - 15:00 | Ezquiaga | Lecture 8: Gravitational collapse. Deriving TOV eqs. |  |
-|    | Thursday 15 May | 15:00 - 17:00 | Ezquiaga | Exercise session 4: |  |
-|    | Friday 16 May | Noon | Van de Meent |  | **Hand-in Sheet 1 due** |
-| 21 | Tuesday 20 May | 10:00 - 12:00 | Ezquiaga | Lecture 9: Chandrasekhar limit, white dwarfs and neutron stars. Evidence of BHs. Gravitational lensing by a BH |  |
-|    | Thursday 22 May | 13:00 - 15:00 | Ezquiaga | Lecture 10: GW general properties + Derivation quadrupole formula|  |
-|    | Thursday 22 May | 15:00 - 17:00 | Ezquiaga | Exercise session 5: |  |
-| 22 | Tuesday 27 May | 10:00 - 12:00 | Ezquiaga |  Lecture 11: GWs from circular binary|  |
+| Week | Date | Time | Location | Lecturer | Topic | Notes |
+|:---:|:---|:---:|:---|:---|:---|:---|
+| 17 | Tuesday 22 April | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
+|    | Thursday 24 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
+|    | Thursday 24 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1: |  |
+| 18 | Tuesday 29 April | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 3: Kerr Geodesics |  |
+|    | Thursday 1 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
+|    | Thursday 1 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2: |  |
+| 19 | Tuesday 6 May | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 5: Black hole perturbations |  |
+|    | Thursday 8 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 6: The Teukolsky equation |  |
+|    | Thursday 8 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3: |  |
+| 20 | Tuesday 12 May | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 7: Quasinormal modes |  |
+|    | Thursday 15 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 8: Gravitational collapse. Deriving TOV eqs. |  |
+|    | Thursday 15 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4: |  |
+|    | Friday 16 May | Noon | Van de Meent | | | **Hand-in Sheet 1 due** |
+| 21 | Tuesday 20 May | 10:00 - 12:00 | Aud. A | Ezquiaga | Lecture 9: Chandrasekhar limit, white dwarfs and neutron stars. Evidence of BHs. Gravitational lensing by a BH |  |
+|    | Thursday 22 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 10: GW general properties + Derivation quadrupole formula|  |
+|    | Thursday 22 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: |  |
+| 22 | Tuesday 27 May | 10:00 - 12:00 | Aud. B | Ezquiaga |  Lecture 11: GWs from circular binary|  |
 |    | Thursday 29 May | |  |**Public Holiday** |  |
-| 23 | Tuesday 3 June | 10:00 - 12:00 | Ezquiaga | Lecture 12: GW prop curved backgrounds + cosmo prop|  |
+| 23 | Tuesday 3 June | 10:00 - 12:00 | Aud. B | Ezquiaga | Lecture 12: GW prop curved backgrounds + cosmo prop|  |
 |    | Thursday 5 June |  |  | **Public Holiday** |  |
-| 24 | Tuesday 10 June | 10:00 - 12:00 | Ezquiaga | Lecture 13: Gravitational lensing|  |
-|    | Thursday 12 June | 13:00 - 15:00 | Ezquiaga | Lecture 14: GW detectors + matched filtering / Parameter estimation + population analyses|  |
-|    | Thursday 12 June | 15:00 - 17:00 | Ezquiaga | Exercise session 6: Q & A|  |
+| 24 | Tuesday 10 June | 10:00 - 12:00 | Aud. B | Ezquiaga | Lecture 13: Gravitational lensing|  |
+|    | Thursday 12 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering / Parameter estimation + population analyses|  |
+|    | Thursday 12 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: Q & A|  |
 |    | Friday 13 June | Noon | Ezquiaga |  | **Hand-in Sheet 2 due** |
 | 25 | Monday 16 June | Noon |  |   | **Take home exam available** |
 |    | Thursday 19 June | Noon |  |  | **Take home exam due** |
