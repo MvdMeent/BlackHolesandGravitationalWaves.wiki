@@ -34,7 +34,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 | 20 | Tuesday 12 May | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 7: Quasinormal modes |  |
 |    | Thursday 15 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 8: Gravitational collapse. Deriving TOV eqs. |  |
 |    | Thursday 15 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4: |  |
-|    | Friday 16 May | Noon | | Van de Meent |  | **Hand-in Sheet 1 due** |
+|    | Friday 16 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
 | 21 | Tuesday 20 May | 10:00 - 12:00 | Aud. A | Ezquiaga | Lecture 9: Chandrasekhar limit, white dwarfs and neutron stars. Evidence of BHs. Gravitational lensing by a BH |  |
 |    | Thursday 22 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 10: GW general properties + Derivation quadrupole formula|  |
 |    | Thursday 22 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: |  |
@@ -45,7 +45,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 | 24 | Tuesday 10 June | 10:00 - 12:00 | Aud. B | Ezquiaga | Lecture 13: Gravitational lensing|  |
 |    | Thursday 12 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering / Parameter estimation + population analyses|  |
 |    | Thursday 12 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: Q & A|  |
-|    | Friday 13 June | Noon | | Ezquiaga |  | **Hand-in Sheet 2 due** |
+|    | Friday 13 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
 | 25 | Monday 16 June | Noon |  |  | | **Take home exam available** |
 |    | Thursday 19 June | Noon |  |  | **Take home exam due** |
 
