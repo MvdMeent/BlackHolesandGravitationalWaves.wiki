@@ -11,13 +11,12 @@ This course is designed for master and graduate students. Previous knowledge of 
 
 # Class schedule
 
-Room: TBD
 
-| Day | Type | Time |
+| Day | Type | Time | Room |
 |---|---|---|
-| Tuesday | Lecture | 10:00 - 12:00 |
-| Thursday | Lecture | 13:00 - 15:00 |
-| | Exercise session | 15:00 - 17:00 |
+| Tuesday | Lecture | 10:00 - 12:00 | Auditorium A or B (see schedule below) |
+| Thursday | Lecture | 13:00 - 15:00 | Auditorium D |
+| | Exercise session | 15:00 - 17:00 | Auditorium D |
 
 ## Week by Week
 
