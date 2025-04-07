@@ -13,7 +13,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 
 
 | Day | Type | Time | Room |
-|---|---|---|
+|---|---|---|---|
 | Tuesday | Lecture | 10:00 - 12:00 | Auditorium A or B (see schedule below) |
 | Thursday | Lecture | 13:00 - 15:00 | Auditorium D |
 | | Exercise session | 15:00 - 17:00 | Auditorium D |
