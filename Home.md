@@ -1,5 +1,4 @@
 Welcome to the Black Holes and Gravitational Waves 2025 course page.
-**UNDER CONSTRUCTION**
 
 
 # Course Description
