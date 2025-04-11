@@ -56,7 +56,8 @@ This course is designed for master and graduate students. Previous knowledge of 
 The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. And a take home exam in week 25. The relative weight of each in the final grade will be 20% for each of the hand-in sheets and 60% for the take home exam.
 
 # Literature
-The lecture notes are available [here](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/BHandGWnotes.pdf). (These notes are a work in progress and will be updated as the course progresses.)
+The lecture notes are available [here](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Lecture_Notes_BHs_GWs.pdf). These notes will be the base of the course and already contain the relevant material. However, they may still be updated as the course progresses to add further details or correct typos. 
+If they happen, relevant updates will be announced during the course. 
 
 In addition we will be referring to several sources from additional reading:
 * "General Relativity and Cosmology", [Lecture Notes](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/other_resources/GR%20Lecture%20Notes%202023.pdf) by Troels Harmark
