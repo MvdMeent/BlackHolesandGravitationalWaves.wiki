@@ -23,7 +23,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |:---:|:---|:---:|:---|:---|:---|:---|
 | 17 | Tuesday 22 April | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
 |    | Thursday 24 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
-|    | Thursday 24 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1: |  |
+|    | Thursday 24 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1: Discuss Ex. 1.1 and 1.2 |  |
 | 18 | Tuesday 29 April | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 3: Kerr Geodesics |  |
 |    | Thursday 1 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
 |    | Thursday 1 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2: |  |
