@@ -26,7 +26,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 24 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1: Discuss Ex. 1.1 and 1.2 |  |
 | 18 | Tuesday 29 April | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 3: Kerr Geodesics |  |
 |    | Thursday 1 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
-|    | Thursday 1 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2: |  |
+|    | Thursday 1 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2: Discuss Ex. 1.3, 2.1, and 2.2|  |
 | 19 | Tuesday 6 May | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 5: Black hole perturbations |  |
 |    | Thursday 8 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 6: The Teukolsky equation |  |
 |    | Thursday 8 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3: |  |
