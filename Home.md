@@ -66,3 +66,7 @@ In addition we will be referring to several sources from additional reading:
 * Sean M. Carroll,  "Spacetime and Geometry" , based on [these lecture notes](https://arxiv.org/abs/gr-qc/9712019).
 * Michele Maggiore, "Gravitational Waves"
 * James Hartle, "Gravity"
+
+# Resources
+* The [black hole perturbation toolkit](https://bhptoolkit.org/)
+* [SageMath](https://www.sagemath.org/)
