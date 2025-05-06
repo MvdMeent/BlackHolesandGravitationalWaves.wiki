@@ -29,7 +29,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 1 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2: Discuss Ex. 1.3, 2.1, and 2.2|  |
 | 19 | Tuesday 6 May | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 5: Black hole perturbations |  |
 |    | Thursday 8 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 6: The Teukolsky equation |  |
-|    | Thursday 8 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3: Ex. 2.3 and 3.1|  |
+|    | Thursday 8 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3: Ex. 2.3 and 3.1| [Hand-in sheet 1 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Exercises%20/Handinsheets_2025/HandinSheet-1.pdf) |
 | 20 | Tuesday 12 May | 10:00 - 12:00 | Aud. A | Van de Meent | Lecture 7: Quasinormal modes |  |
 |    | Thursday 15 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
 |    | Thursday 15 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4: |  |
