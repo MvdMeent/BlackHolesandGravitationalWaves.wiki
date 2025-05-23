@@ -35,7 +35,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 15 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula | Recommended to do Ex. 5.1 |
 |    | Friday 16 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
 | 21 | Tuesday 20 May | 10:00 - 12:00 | Aud. A | Ezquiaga | Lecture 10: GWs from circular binary | Recommended Ex. 5.4 and 5.5 |
-|    | Thursday 22 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Special Lecture: Inspiral - Merger - Ringdown |  |
+|    | Thursday 22 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Special Lecture: Inspiral - Merger - Ringdown |  [Google collab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb)|
 |    | Thursday 22 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: hands-on | Bring your computer! |
 | 22 | Tuesday 27 May | 10:00 - 12:00 | Aud. B | Ezquiaga |  Lecture 11: GW prop curved backgrounds + cosmo prop|  |
 |    | Thursday 29 May | | | |**Public Holiday** |  |
