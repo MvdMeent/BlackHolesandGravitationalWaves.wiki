@@ -38,7 +38,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 22 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Special Lecture: Inspiral - Merger - Ringdown |  [Google collab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb)|
 |    | Thursday 22 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: hands-on | Bring your computer! |
 | 22 | Tuesday 27 May | 10:00 - 12:00 | Aud. B | Ezquiaga |  Lecture 11: GW prop curved backgrounds + cosmo prop|  |
-|    | Thursday 29 May | | | |**Public Holiday** |  |
+|    | Thursday 29 May | | | |**Public Holiday** |  [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/tree/main/Exercises%20/Handinsheets_2025)|
 | 23 | Tuesday 3 June | 10:00 - 12:00 | Aud. B | Ezquiaga | Lecture 12: Gravitational lensing|  |
 |    | Thursday 5 June |  | | | **Public Holiday** |  |
 | 24 | Tuesday 10 June | 10:00 - 12:00 | Aud. B | Ezquiaga | Lecture 13: GW detectors + matched filtering|  |
