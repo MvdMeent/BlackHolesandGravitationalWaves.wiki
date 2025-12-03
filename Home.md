@@ -1,3 +1,4 @@
+**Under construction**
 Welcome to the Black Holes and Gravitational Waves 2026 course page.
 
 
@@ -26,22 +27,19 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 23 April | 15:00 - 17:00 | ? | Van de Meent | Exercise session 1: <!--- Discuss Ex. 1.1 and 1.2 --> |  |
 | 18 | Tuesday 28 April | 10:00 - 12:00 | ? | Van de Meent | Lecture 3: Kerr Geodesics |  |
 |    | Thursday 30 April | 13:00 - 15:00 | ? | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
-|    | Thursday 30 April | 15:00 - 17:00 | ? | Van de Meent | Exercise session 2: Discuss Ex. 1.3, 2.1, and 2.2|  |
+|    | Thursday 30 April | 15:00 - 17:00 | ? | Van de Meent | Exercise session 2: <!--- Discuss Ex. 1.3, 2.1, and 2.2 -->|  |
 | 19 | Tuesday 5 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 5: Black hole perturbations |  |
 |    | Thursday 7 May | 13:00 - 15:00 | ? | Van de Meent | Lecture 6: The Teukolsky equation |  |
-|    | Thursday 7 May | 15:00 - 17:00 | ? | Van de Meent | Exercise session 3: Ex. 2.3 and 3.1| [Hand-in sheet 1 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/486f89e1781d5ccd53b63dba0b3ba13251cccfb0/Exercises%20/Handinsheets_2025/HandinSheet-1.pdf) |
+|    | Thursday 7 May | 15:00 - 17:00 | ? | Van de Meent | Exercise session 3: <!--- Ex. 2.3 and 3.1 -->| [Hand-in sheet 1 available]<!---(https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/486f89e1781d5ccd53b63dba0b3ba13251cccfb0/Exercises%20/Handinsheets_2025/HandinSheet-1.pdf)--> |
 | 20 | Tuesday 11 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 7: Quasinormal modes |  |
 |    | Wednesday 12 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
 |    | Thursday 14 May |  | | | **Public Holiday** |  |
-|    | Thursday 14 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them | Derivation TOV eq + Joint discussion BH evidence |
-|    | Thursday 14 May | 15:00 - 17:00 | ? | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula | Recommended to do Ex. 5.1 |
-| 21 | Tuesday 19 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 10: GWs from circular binary | Recommended Ex. 5.4 and 5.5 |
-|    | Thursday 21 May | 13:00 - 15:00 | ? | Ezquiaga | Special Lecture: Inspiral - Merger - Ringdown |  [Google collab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb)|
-|    | Thursday 21 May | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 5: hands-on | Bring your computer! |
-| 22 | Tuesday 26 May | 10:00 - 12:00 | ? | Ezquiaga |  Lecture 11: GW prop curved backgrounds + cosmo prop|  |
-|    | Thursday 28 May | 13:00 - 15:00 | ? | Ezquiaga | |  |
-|    | Thursday 28 May | 15:00 - 17:00 | ? | Ezquiaga | |  |
-|    | Thursday 28 May | | | |**Public Holiday** |  [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/tree/main/Exercises%20/Handinsheets_2025)|
+| 21  | Tuesday 19 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them | Derivation TOV eq + Joint discussion BH evidence |
+|    | Thursday 21 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula | Recommended to do Ex. 5.1 |
+|    | Thursday 21 May | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 4: hands-on | Bring your computer! |
+| 22 | Tuesday 26 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 10: GWs from circular binary | Recommended Ex. 5.4 and 5.5 |
+|    | Thursday 28 May | 13:00 - 15:00 | ? | Ezquiaga | Special Lecture: Inspiral - Merger - Ringdown |  [Google collab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb)|
+|    | Thursday 28 May | 15:00 - 17:00 | ? | Ezquiaga | | [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/tree/main/Exercises%20/Handinsheets_2025) |
 | 23 | Tuesday 2 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 12: Gravitational lensing|  |
 |    | Thursday 4 June | 13:00 - 15:00 | ? | Ezquiaga | |  |
 |    | Thursday 4 June | 15:00 - 17:00 | ? | Ezquiaga | |  |
