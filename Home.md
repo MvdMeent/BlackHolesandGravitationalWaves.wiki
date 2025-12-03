@@ -1,4 +1,4 @@
-Welcome to the Black Holes and Gravitational Waves 2025 course page.
+Welcome to the Black Holes and Gravitational Waves 2026 course page.
 
 
 # Course Description
