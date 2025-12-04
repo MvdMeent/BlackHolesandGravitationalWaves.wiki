@@ -47,7 +47,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 11 June | 13:00 - 15:00 | ? | Ezquiaga | Lecture 14: Parameter estimation + population analyses|  |
 |    | Thursday 11 June | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 6: Q & A|  |
 |    | Friday 12 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
-| 25 | Thursday 18 June | Noon |  |   | **Take home exam** | **To be confirmed** |
+| 25 | Monday 15 June | 9:00 - 17:00 |  |   | **Take home exam** | **To be confirmed** |
 
 
 # Lecturers
