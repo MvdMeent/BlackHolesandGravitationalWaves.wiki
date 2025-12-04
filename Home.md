@@ -31,8 +31,8 @@ This course is designed for master and graduate students. Previous knowledge of 
 | 19 | Tuesday 5 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 5: Black hole perturbations |  |
 |    | Thursday 7 May | 13:00 - 15:00 | ? | Van de Meent | Lecture 6: The Teukolsky equation |  |
 |    | Thursday 7 May | 15:00 - 17:00 | ? | Van de Meent | Exercise session 3: <!--- Ex. 2.3 and 3.1 -->| [Hand-in sheet 1 available]<!---(https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/486f89e1781d5ccd53b63dba0b3ba13251cccfb0/Exercises%20/Handinsheets_2025/HandinSheet-1.pdf)--> |
-| 20 | Tuesday 11 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 7: Quasinormal modes |  |
-|    | Wednesday 12 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
+| 20 | Tuesday 12 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 7: Quasinormal modes |  |
+|    | Wednesday 13 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
 |    | Thursday 14 May |  | | | **Public Holiday** |  |
 | 21  | Tuesday 19 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
 |    | Thursday 21 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
