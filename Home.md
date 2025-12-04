@@ -34,17 +34,17 @@ This course is designed for master and graduate students. Previous knowledge of 
 | 20 | Tuesday 11 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 7: Quasinormal modes |  |
 |    | Wednesday 12 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
 |    | Thursday 14 May |  | | | **Public Holiday** |  |
-| 21  | Tuesday 19 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them | Derivation TOV eq + Joint discussion BH evidence |
-|    | Thursday 21 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula | Recommended to do Ex. 5.1 |
-|    | Thursday 21 May | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 4: hands-on | Bring your computer! |
-| 22 | Tuesday 26 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 10: GWs from circular binary | Recommended Ex. 5.4 and 5.5 |
-|    | Thursday 28 May | 13:00 - 15:00 | ? | Ezquiaga | Special Lecture: Inspiral - Merger - Ringdown |  [Google collab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb)|
-|    | Thursday 28 May | 15:00 - 17:00 | ? | Ezquiaga | | [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/tree/main/Exercises%20/Handinsheets_2025) |
-| 23 | Tuesday 2 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 12: Gravitational lensing|  |
-|    | Thursday 4 June | 13:00 - 15:00 | ? | Ezquiaga | |  |
-|    | Thursday 4 June | 15:00 - 17:00 | ? | Ezquiaga | |  |
-| 24 | Tuesday 9 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 13: GW detectors + matched filtering|  |
-|    | Thursday 11 June | 13:00 - 15:00 | ? | Ezquiaga | Lecture 14: Parameter estimation + population analyses|  |
+| 21  | Tuesday 19 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
+|    | Thursday 21 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
+|    | Thursday 21 May | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 4:  |  |
+| 22 | Tuesday 26 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 10: GWs from circular binary |  |
+|    | Thursday 28 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 11: Inspiral - Merger - Ringdown |  |
+|    | Thursday 28 May | 15:00 - 17:00 | ? | Ezquiaga | | [Hand-in 2 available]() |
+| 23 | Tuesday 2 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 12: Cosmological propagation of GWs |  |
+|    | Thursday 4 June | 13:00 - 15:00 | ? | Ezquiaga | Lecture 13: Gravitational lensing |  |
+|    | Thursday 4 June | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 5: |  |
+| 24 | Tuesday 9 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
+|    | Thursday 11 June | 13:00 - 15:00 | ? | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
 |    | Thursday 11 June | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 6: Q & A|  |
 |    | Friday 12 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
 | 25 | Monday 15 June | 9:00 - 17:00 |  |   | **Take home exam** | **To be confirmed** |
