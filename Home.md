@@ -14,38 +14,38 @@ This course is designed for master and graduate students. Previous knowledge of 
 
 | Day | Type | Time | Room |
 |---|---|---|---|
-| Tuesday | Lecture | 10:00 - 12:00 | TBD |
-| Thursday | Lecture | 13:00 - 15:00 | TBD |
-| | Exercise session | 15:00 - 17:00 | TBD |
+| Tuesday | Lecture | 10:00 - 12:00 | Aud. D |
+| Thursday | Lecture | 13:00 - 15:00 | Aud. D |
+| | Exercise session | 15:00 - 17:00 | Aud. D |
 
 ## Week by Week
 
 | Week | Date | Time | Location | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|:---|
-| 17 | Tuesday 21 April | 10:00 - 12:00 | ? | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
-|    | Thursday 23 April | 13:00 - 15:00 | ? | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
-|    | Thursday 23 April | 15:00 - 17:00 | ? | Van de Meent | Exercise session 1: <!--- Discuss Ex. 1.1 and 1.2 --> |  |
-| 18 | Tuesday 28 April | 10:00 - 12:00 | ? | Van de Meent | Lecture 3: Kerr Geodesics |  |
-|    | Thursday 30 April | 13:00 - 15:00 | ? | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
-|    | Thursday 30 April | 15:00 - 17:00 | ? | Van de Meent | Exercise session 2: <!--- Discuss Ex. 1.3, 2.1, and 2.2 -->|  |
-| 19 | Tuesday 5 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 5: Black hole perturbations |  |
-|    | Thursday 7 May | 13:00 - 15:00 | ? | Van de Meent | Lecture 6: The Teukolsky equation |  |
-|    | Thursday 7 May | 15:00 - 17:00 | ? | Van de Meent | Exercise session 3: <!--- Ex. 2.3 and 3.1 -->| [Hand-in sheet 1 available]<!---(https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/486f89e1781d5ccd53b63dba0b3ba13251cccfb0/Exercises%20/Handinsheets_2025/HandinSheet-1.pdf)--> |
-| 20 | Tuesday 12 May | 10:00 - 12:00 | ? | Van de Meent | Lecture 7: Quasinormal modes |  |
+| 17 | Tuesday 21 April | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
+|    | Thursday 23 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
+|    | Thursday 23 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1: <!--- Discuss Ex. 1.1 and 1.2 --> |  |
+| 18 | Tuesday 28 April | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 3: Kerr Geodesics |  |
+|    | Thursday 30 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
+|    | Thursday 30 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2: <!--- Discuss Ex. 1.3, 2.1, and 2.2 -->|  |
+| 19 | Tuesday 5 May | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 5: Black hole perturbations |  |
+|    | Thursday 7 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 6: The Teukolsky equation |  |
+|    | Thursday 7 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3: <!--- Ex. 2.3 and 3.1 -->| [Hand-in sheet 1 available]<!---(https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/486f89e1781d5ccd53b63dba0b3ba13251cccfb0/Exercises%20/Handinsheets_2025/HandinSheet-1.pdf)--> |
+| 20 | Tuesday 12 May | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 7: Quasinormal modes |  |
 |    | Wednesday 13 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
 |    | Thursday 14 May |  | | | **Public Holiday** |  |
-| 21  | Tuesday 19 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
-|    | Thursday 21 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
-|    | Thursday 21 May | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 4:  |  |
-| 22 | Tuesday 26 May | 10:00 - 12:00 | ? | Ezquiaga | Lecture 10: GWs from circular binary |  |
-|    | Thursday 28 May | 13:00 - 15:00 | ? | Ezquiaga | Lecture 11: Inspiral - Merger - Ringdown |  |
-|    | Thursday 28 May | 15:00 - 17:00 | ? | Ezquiaga | | [Hand-in 2 available]() |
-| 23 | Tuesday 2 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 12: Cosmological propagation of GWs |  |
-|    | Thursday 4 June | 13:00 - 15:00 | ? | Ezquiaga | Lecture 13: Gravitational lensing |  |
-|    | Thursday 4 June | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 5: |  |
-| 24 | Tuesday 9 June | 10:00 - 12:00 | ? | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
-|    | Thursday 11 June | 13:00 - 15:00 | ? | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
-|    | Thursday 11 June | 15:00 - 17:00 | ? | Ezquiaga | Exercise session 6: Q & A|  |
+| 21  | Tuesday 19 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
+|    | Thursday 21 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
+|    | Thursday 21 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4:  |  |
+| 22 | Tuesday 26 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
+|    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Inspiral - Merger - Ringdown |  |
+|    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | | [Hand-in 2 available]() |
+| 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Cosmological propagation of GWs |  |
+|    | Thursday 4 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
+|    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: |  |
+| 24 | Tuesday 9 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
+|    | Thursday 11 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
+|    | Thursday 11 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: Q & A|  |
 |    | Friday 12 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
 | 25 | Monday 15 June | 9:00 - 17:00 |  |   | **Take home exam** | **To be confirmed** |
 
