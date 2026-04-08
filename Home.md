@@ -39,13 +39,13 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 21 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4:  |  |
 | 22 | Tuesday 26 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
 |    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Inspiral - Merger - Ringdown |  |
-|    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | | [Hand-in 2 available]() |
+|    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: | [Hand-in 2 available]() |
 | 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Cosmological propagation of GWs |  |
 |    | Thursday 4 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
-|    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: |  |
+|    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: |  |
 | 24 | Tuesday 9 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
 |    | Thursday 11 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
-|    | Thursday 11 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: Q & A|  |
+|    | Thursday 11 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 7: Q & A|  |
 |    | Friday 12 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
 | 25 | Monday 15 June | 9:00 - 17:00 |  |   | **Take home exam** | **To be confirmed** |
 
