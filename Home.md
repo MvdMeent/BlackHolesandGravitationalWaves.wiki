@@ -37,9 +37,9 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 21 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
 |    | Thursday 21 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4:  |  |
 | 22 | Tuesday 26 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
-|    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Inspiral - Merger - Ringdown |  |
+|    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Cosmological propagation of GWs |  |
 |    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: | [Hand-in 2 available]() |
-| 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Cosmological propagation of GWs |  |
+| 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Inspiral - Merger - Ringdown | invited lecture by Simon Maenaut |
 |    | Thursday 4 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
 |    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: |  |
 | 24 | Tuesday 9 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
