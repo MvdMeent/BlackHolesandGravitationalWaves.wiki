@@ -35,7 +35,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 14 May |  | | | **Public Holiday** |  |
 | 21  | Tuesday 19 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
 |    | Thursday 21 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
-|    | Thursday 21 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4:  |  |
+|    | Thursday 21 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4: 5.1, 5.3, bonus 4.3 |  |
 | 22 | Tuesday 26 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
 |    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Cosmological propagation of GWs |  |
 |    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: | [Hand-in 2 available]() |
