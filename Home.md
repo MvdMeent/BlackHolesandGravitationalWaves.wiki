@@ -41,7 +41,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: 5.5, 5.7, 5.4 | [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Exercises/Handinsheets_2026/HandinSheet-2.pdf) |
 | 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Inspiral - Merger - Ringdown | invited lecture by Simon Maenaut. Check new section 5.3 of lecture notes |
 |    | Thursday 4 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
-|    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: |  |
+|    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: 6.2, 6.3 |  |
 | 24 | Tuesday 9 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
 |    | Thursday 11 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
 |    | Thursday 11 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 7: Q & A|  |
