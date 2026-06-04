@@ -39,7 +39,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 | 22 | Tuesday 26 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
 |    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Cosmological propagation of GWs |  |
 |    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: 5.5, 5.7, 5.4 | [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Exercises/Handinsheets_2026/HandinSheet-2.pdf) |
-| 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Inspiral - Merger - Ringdown | invited lecture by Simon Maenaut. Check new section 5.3 of lecture notes |
+| 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Inspiral - Merger - Ringdown | invited lecture by Simon Maenaut. Check new section 5.3 of lecture notes. [Google colab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb) |
 |    | Thursday 4 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
 |    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: 6.2, 6.3 |  |
 | 24 | Tuesday 9 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
