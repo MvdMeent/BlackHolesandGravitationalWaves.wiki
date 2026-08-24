@@ -21,32 +21,32 @@ This course is designed for master and graduate students. Previous knowledge of 
 
 | Week | Date | Time | Location | Lecturer | Topic | Notes |
 |:---:|:---|:---:|:---|:---|:---|:---|
-| 17 | Tuesday 21 April | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
-|    | Thursday 23 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
-|    | Thursday 23 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1:  Discuss Ex. 1.1 and 1.2  |  |
-| 18 | Tuesday 28 April | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 3: Kerr Geodesics |  |
-|    | Thursday 30 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 4: Kerr Geodesics (Continued) |  |
-|    | Thursday 30 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2:  Discuss Ex. 1.3, 2.1, 2.2, and 2.3 |  |
-| 19 | Tuesday 5 May | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 5: Black hole perturbations |  |
-|    | Thursday 7 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 6: The Teukolsky equation |  |
-|    | Thursday 7 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3:   Ex. [3.0](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/6a61ecd093c4d0ad496cc7fde854aac33eba89ed/part_I_van_de_meent/ex30.pdf), 3.1, and 3.2 | [Hand-in sheet 1 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/6a61ecd093c4d0ad496cc7fde854aac33eba89ed/Exercises/Handinsheets_2026/HandinSheet-1.pdf) |
-| 20 | Tuesday 12 May | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 7: Quasinormal modes |  |
-|    | Wednesday 13 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |
-|    | Thursday 14 May |  | | | **Public Holiday** |  |
-| 21  | Tuesday 19 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
-|    | Thursday 21 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
-|    | Thursday 21 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4: 5.1, 5.3, bonus 4.3 |  |
-| 22 | Tuesday 26 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
-|    | Thursday 28 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Cosmological propagation of GWs |  |
-|    | Thursday 28 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: 5.5, 5.7, 5.4 | [Hand-in 2 available](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Exercises/Handinsheets_2026/HandinSheet-2.pdf) |
-| 23 | Tuesday 2 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Inspiral - Merger - Ringdown | invited lecture by Simon Maenaut. Check new section 5.3 of lecture notes. [Google colab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb) |
-|    | Thursday 4 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
-|    | Thursday 4 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: 6.2, 6.3 |  |
-| 24 | Tuesday 9 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
-|    | Thursday 11 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
-|    | Thursday 11 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 7: Q & A|  |
-|    | Friday 12 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
-| 25 | Monday 15 June | 9:00 - 17:00 |  |   | **Take home exam** | [Exam 2026](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Exam/Exam_2026.pdf) |
+| 17 | Tuesday 27 April | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 1: Causal structure and Penrose diagrams |  |
+|    | Thursday 29 April | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 2: Penrose diagram of a Kerr black hole |  |
+|    | Thursday 29 April | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 1:  Discuss Ex. 1.1 and 1.2  |  |
+| 18 | Tuesday 4 May | 10:00 - 12:00 | Aud. D | Van de Meent | Lecture 3: Kerr Geodesics |  |
+|    | Thursday 6 May | 13:00 - 15:00 |  |  | **Public Holiday* |  |
+| 19 | Tuesday 11 May | 10:00 - 12:00 | Aud. D | Van de Meent |  Lecture 4: Kerr Geodesics (Continued) |  |
+|    | Thursday 13 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 5: Black hole perturbations
+|    | Thursday 13 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 2:    | Hand-in sheet 1 available |
+| 20 | Tuesday 18 May | 10:00 - 12:00 | Aud. D | Van de Meent |Lecture 6: The Teukolsky equation |  |
+|    | Thursday 20 May | 13:00 - 15:00 | Aud. D | Van de Meent | Lecture 7: Quasinormal modes | |
+|    | Thursday 20 May | 15:00 - 17:00 | Aud. D | Van de Meent | Exercise session 3:    | Hand-in sheet 1 available |
+|    | Friday 21 May | Noon | | Van de Meent  | **Hand-in Sheet 1 due** | |  |
+| 21 | Tuesday 25 May | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 8: Black holes in our Universe: how they form, how we find them |  |
+|    | Thursday 27 May | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 9: GW general properties + Derivation quadrupole formula |  |
+|    | Thursday 27 May | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 4: 5.1, 5.3, bonus 4.3 |  |
+| 22 | Tuesday 1 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 10: GWs from circular binary |  |
+|    | Thursday 3 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 11: Cosmological propagation of GWs |  |
+|    | Thursday 3 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 5: 5.5, 5.7, 5.4 | Hand-in 2 available |
+| 23 | Tuesday 8 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 12: Inspiral - Merger - Ringdown | invited lecture by Simon Maenaut. Check new section 5.3 of lecture notes. [Google colab](https://colab.research.google.com/github/ricokaloklo/black-holes-and-gravitational-waves-2025-special-lecture/blob/master/explore_inspiral_merger_ringdown_waveforms.ipynb) |
+|    | Thursday 10 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 13: Gravitational lensing |  |
+|    | Thursday 10 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 6: 6.2, 6.3 |  |
+| 24 | Tuesday 15 June | 10:00 - 12:00 | Aud. D | Ezquiaga | Lecture 14: GW detectors + matched filtering|  |
+|    | Thursday 17 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
+|    | Thursday 17 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 7: Q & A|  |
+|    | Friday 18 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
+| 25 | Monday 21 June | 9:00 - 17:00 |  |   | **Take home exam** | **To be confirmed** |
 
 
 # Lecturers
