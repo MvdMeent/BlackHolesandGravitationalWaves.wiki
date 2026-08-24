@@ -13,9 +13,9 @@ This course is designed for master and graduate students. Previous knowledge of 
 
 | Day | Type | Time | Room |
 |---|---|---|---|
-| Tuesday | Lecture | 10:00 - 12:00 | Aud. D |
-| Thursday | Lecture | 13:00 - 15:00 | Aud. D |
-| | Exercise session | 15:00 - 17:00 | Aud. D |
+| Tuesday | Lecture | 10:00 - 12:00 | TBD|
+| Thursday | Lecture | 13:00 - 15:00 | TBD |
+| | Exercise session | 15:00 - 17:00 | TBD |
 
 ## Week by Week
 
