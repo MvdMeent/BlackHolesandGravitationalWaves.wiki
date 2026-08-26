@@ -46,7 +46,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 |    | Thursday 17 June | 13:00 - 15:00 | Aud. D | Ezquiaga | Lecture 15: Parameter estimation + population analyses|  |
 |    | Thursday 17 June | 15:00 - 17:00 | Aud. D | Ezquiaga | Exercise session 7: Q & A|  |
 |    | Friday 18 June | Noon | | Ezquiaga  | **Hand-in Sheet 2 due** | |
-| 25 | Monday 21 June | 9:00 - 17:00 |  |   | **Take home exam** | **To be confirmed** |
+| 25 |  |  |  |   | **oral exam** | **To be confirmed** |
 
 
 # Lecturers
@@ -54,7 +54,7 @@ This course is designed for master and graduate students. Previous knowledge of 
 * Jose Maria Ezquiaga, Office 02-2-Cc11, E-mail: jose.ezquiaga@nbi.ku.dk
 
 # Evaluation
-The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. And a take home exam in week 25. The relative weight of each in the final grade will be 20% for each of the hand-in sheets and 60% for the take home exam.
+The course will be evaluated based on two hand in exercise sheets due at the end of each 4 week sub-block. And an oral exam in week 25. The relative weight of each in the final grade will be 20% for each of the hand-in sheets and 60% for the oral exam.
 
 # Literature
 The lecture notes are available [here](https://github.com/MvdMeent/BlackHolesandGravitationalWaves/blob/main/Lecture_Notes_BHs_GWs.pdf). These notes will be the base of the course and already contain the relevant material. However, they may still be updated as the course progresses to add further details or correct typos. 
